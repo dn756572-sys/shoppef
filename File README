@@ -1,0 +1,64 @@
+# 🍕 Food Ordering System
+
+Hệ thống đặt đồ ăn trực tuyến hoàn chỉnh với đầy đủ tính năng cho cả khách hàng và quản trị viên.
+
+## 🚀 Tính năng nổi bật
+
+### 👥 Cho khách hàng
+- ✅ Đăng ký/Đăng nhập tài khoản
+- ✅ Duyệt menu và tìm kiếm món ăn
+- ✅ Thêm món vào giỏ hàng
+- ✅ Đặt hàng và thanh toán
+- ✅ Theo dõi đơn hàng real-time
+- ✅ Đánh giá và bình luận món ăn
+- ✅ Chat hỗ trợ trực tuyến
+- ✅ Quản lý hồ sơ cá nhân
+- ✅ Lưu địa chỉ giao hàng
+
+### 👨‍💼 Cho quản trị viên
+- ✅ Dashboard thống kê
+- ✅ Quản lý người dùng
+- ✅ Quản lý menu và danh mục
+- ✅ Quản lý đơn hàng
+- ✅ Quản lý voucher/khuyến mãi
+- ✅ Quản lý đánh giá
+- ✅ Báo cáo và thống kê
+- ✅ Xuất báo cáo (Excel, PDF, CSV)
+
+## 🛠 Công nghệ sử dụng
+
+### Backend
+- **Node.js + Express.js** - Server framework
+- **SQL Server** - Database
+- **JWT** - Authentication
+- **Socket.io** - Real-time communication
+- **Cloudinary** - Image upload & storage
+- **Nodemailer** - Email service
+- **ExcelJS & PDFKit** - Report export
+
+### Frontend
+- **React.js + Vite** - Frontend framework
+- **Tailwind CSS** - Styling
+- **React Router** - Routing
+- **Context API** - State management
+- **Axios** - HTTP client
+- **Socket.io Client** - Real-time features
+
+## 📦 Cài đặt và chạy
+
+### Prerequisites
+- Node.js 16+
+- SQL Server
+- npm hoặc yarn
+
+### Backend Setup
+```bash
+cd backend
+npm install
+
+# Tạo file .env
+cp .env.example .env
+# Chỉnh sửa .env với thông tin database của bạn
+
+# Chạy server
+npm run dev
